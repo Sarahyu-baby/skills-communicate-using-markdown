@@ -4,10 +4,6 @@
 
 ###### This is an `<h6>` header, which is the smallest
 
-
-
-
-
-
-
 tried different sizes of header
+
+![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
